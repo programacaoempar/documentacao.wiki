@@ -1,0 +1,10 @@
+**1. Pre-requisitos** 
+ - Ter instalado o [ubuntu](https://ubuntu.com/)
+
+**2. Investimento**
+ - [Alura](https://www.alura.com.br/) (recomendado)
+ - [Udemy](https://udemy.com/)
+
+**3. Cursos**
+ - [Cursos de lógica](https://www.alura.com.br/cursos-online-programacao/logica)
+ - [Curso de orientação a objeto](https://www.alura.com.br/curso-online-java-introducao-orientacao-objetos)
