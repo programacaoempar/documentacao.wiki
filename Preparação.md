@@ -1,5 +1,6 @@
 **1. Pre-requisitos** 
  - Ter instalado o [ubuntu](https://ubuntu.com/)
+ - Criar uma conta no [github](https://github.com/)
 
 **2. Investimento**
  - [Alura](https://www.alura.com.br/) (recomendado)
