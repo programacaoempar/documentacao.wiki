@@ -10,3 +10,5 @@
 **3. Sugestão de Cursos**
  - [Cursos de lógica](https://www.alura.com.br/cursos-online-programacao/logica)
  - [Curso de orientação a objeto](https://www.alura.com.br/curso-online-java-introducao-orientacao-objetos)
+
+ - [Curso de lógica](https://www.udemy.com/course/java-curso-logica-de-programacao)
